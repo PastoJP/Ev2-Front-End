@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Encuesta de Satisfacción</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <main class="contenedor">
+    <form id="formularioEncuesta" class="formulario">
+      <h1>Encuesta de Satisfacción</h1>
+      <p class="subtitulo">Cadena de Restaurantes BuenSabor</p>
+
+      <div class="campo">
+        <label for="cliente">Nombre del cliente</label>
+        <input type="text" id="cliente" placeholder="Ej: Carla Soto">
+      </div>
+
+      <div class="campo">
+        <label for="sucursal">Sucursal visitada</label>
+        <input type="text" id="sucursal" placeholder="Ej: BuenSabor Providencia">
+      </div>
+
+      <div class="encabezado-aspectos">
+        <span>Aspecto evaluado</span>
+        <span>Calif. (1-5)</span>
+        <span>Peso (%)</span>
+      </div>
+
+      <div class="fila-aspecto">
+        <input type="text" id="aspecto1" value="Calidad de la comida">
+        <input type="number" id="calificacion1" min="1" max="5" value="5">
+        <input type="number" id="peso1" min="0" max="100" value="30">
+      </div>
+
+      <div class="fila-aspecto">
+        <input type="text" id="aspecto2" value="Atención del personal">
+        <input type="number" id="calificacion2" min="1" max="5" value="4">
+        <input type="number" id="peso2" min="0" max="100" value="25">
+      </div>
+
+      <div class="fila-aspecto">
+        <input type="text" id="aspecto3" value="Tiempo de espera">
+        <input type="number" id="calificacion3" min="1" max="5" value="3">
+        <input type="number" id="peso3" min="0" max="100" value="15">
+      </div>
+
+      <div class="fila-aspecto">
+        <input type="text" id="aspecto4" value="Limpieza del local">
+        <input type="number" id="calificacion4" min="1" max="5" value="5">
+        <input type="number" id="peso4" min="0" max="100" value="20">
+      </div>
+
+      <div class="fila-aspecto">
+        <input type="text" id="aspecto5" value="Relación precio/calidad">
+        <input type="number" id="calificacion5" min="1" max="5" value="4">
+        <input type="number" id="peso5" min="0" max="100" value="10">
+      </div>
+
+      <div class="suma-pesos">
+        <span>Suma actual de pesos:</span>
+        <strong id="sumaPesos">100%</strong>
+      </div>
+
+      <button type="submit">Calcular satisfacción</button>
+
+      <div id="errores" class="errores oculto"></div>
+
+      <div id="resultado" class="resultado oculto"></div>
+    </form>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
